@@ -74,7 +74,7 @@ These configuration files should be stored below _/etc/mirrorcache/_ named **_co
 | MIRRORCACHE_ROOT                   | List of base directories.  |
 | MIRRORCACHE_ROOT_LONGITUDE         | Longitude of the MirrorCache server location. |
 | MIRRORCACHE_STAT_FLUSH_COUNT       | How many statistic entries (of mirrors) should be collected? |
-| MIRRORCACHE_TOP_FOLDERS            | Base directory for various MirrorCache data (stored in sub-directories) like metalink hashes as example. |
+| MIRRORCACHE_TOP_FOLDERS            | Base directory mainly for various MirrorCache data (stored in sub-directories) stored on local disk like metalink hashes as example. Routes to directories below these folder are handled differently than routes for dynamic (DB) content like /rest or /app. |
 | MIRRORCACHE_VPN_PREFIX             | If there are users connecting to an internal MirrorCache instance via VPN, add the prefix here to notify MirrorCache that there might be no optimal mirror for them. |
 | MIRRORCACHE_WORKERS                | Amount of background workers. |
 | MIRRORCACHE_ZSYNC_COLLECT          | Which file ending should be used for zync? |
